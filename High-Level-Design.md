@@ -3,10 +3,6 @@ This is a web-based system to track payments made by players in a 5-a-side squad
 
 ## Implementation
 
-### Entities
-* players 
-* matches
-
 ### Requirements
 The system will store a list of players
 The system will allow the user to maintain the list of players
