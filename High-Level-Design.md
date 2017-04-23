@@ -16,7 +16,7 @@ The system will be able to calculate credits/debits on a player basis
 
 Player: PlayerID,Name,Balance  
 Team: TeamID,MatchID,Player1,Player2,Player3,Player4,Player5,Player6,Player7,Player8,Player9,Player10  
-Match: MatchID,Team1ID,Team2ID,Date,Score
+Match: MatchID,Team1ID,Team2ID,Date,Score,MOTMID
 
  
 
