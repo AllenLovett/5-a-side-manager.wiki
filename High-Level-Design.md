@@ -19,5 +19,9 @@ Team: TeamID,MatchID,Player1,Player2,Player3,Player4,Player5,Player6,Player7,Pla
 Match: MatchID,Team1ID,Team2ID,Date,Score,MOTMID
 Payment:PaymentID,PlayerID,Date,Type,Method,Amount,Notes
 
-
+## Methods
+1. Create/Update/Delete Player
+2. Create/Update/Delete Match
+3. Create/Update/Delete Team
+4. Create/Update/Delete Payment
 
