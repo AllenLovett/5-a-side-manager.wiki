@@ -14,10 +14,10 @@ The system will be able to calculate credits/debits on a player basis
 
 ## Data model
 
-Player: PlayerID,Name,Email  
+Player: PlayerID,Name,Email,Status  
 Team: TeamID,MatchID,Player1,Player2,Player3,Player4,Player5,Player6,Player7,Player8,Player9,Player10  
 Match: MatchID,Team1ID,Team2ID,Date,Score,MOTMID
-Payment:PaymentID,PlayerID,Date,Type,Method,Amount,Notes
+Payment: PaymentID,PlayerID,Date,Type,Method,Amount,Notes  
 
 ## Methods
 1. Create/Update/Delete Player
